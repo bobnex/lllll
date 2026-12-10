@@ -1,0 +1,5 @@
+import {Heart,Flag,Bookmark} from 'lucide-react'
+import type {Confession} from '../types/platform'
+export default function ConfessionCard({item,onReact,onSave,onReport}:{item:Confession,onReact:()=>void,onSave:()=>void,onReport:()=>void}){
+ return <article className="panel p-5 space-y-4"><div className="flex justify-between items-center"><span className="text-xs px-3 py-1 rounded-full bg-violet-400/10 text-violet-200">{item.category}</span><span className="text-xs muted">{item.createdAt?.toDate?.().toLocaleDateString?.()||'Recently'}</span></div><p className="leading-7 whitespace-pre-wrap break-words">{item.body}</p><div className="flex items-center gap-5 pt-2 border-t border-white/5"><button onClick={onReact} className="text-sm muted flex gap-2 items-center"><Heart size={16}/> {item.reactionCount||0}</button><button onClick={onSave} className="text-sm muted flex gap-2 items-center"><Bookmark size={16}/> Save</button><button onClick={onReport} className="text-sm muted flex gap-2 items-center ml-auto"><Flag size={16}/> Report</button></div></article>
+}
