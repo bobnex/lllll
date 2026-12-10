@@ -1,7 +1,0 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-:root{font-family:Inter,system-ui,sans-serif;color:#f4f1fa;background:#0b0b12;font-synthesis:none;text-rendering:optimizeLegibility}
-*{box-sizing:border-box}body{margin:0;min-width:320px;min-height:100vh;background:radial-gradient(ellipse at 15% 0%,rgba(124,58,237,.18),transparent 42%),radial-gradient(ellipse at 100% 20%,rgba(236,72,153,.10),transparent 38%),#0b0b12}
-button,input,textarea{font:inherit}button{cursor:pointer}.glass{background:rgba(22,20,34,.82);border:1px solid rgba(255,255,255,.09);backdrop-filter:blur(16px)}.field{width:100%;background:#11101a;border:1px solid #30283f;border-radius:13px;padding:12px 14px;color:#fff;outline:none}.field:focus{border-color:#a78bfa;box-shadow:0 0 0 3px #a78bfa22}.btn{border-radius:13px;padding:11px 16px;font-weight:700;background:linear-gradient(110deg,#7c3aed,#db2777);color:white}.btn:disabled{opacity:.55;cursor:not-allowed}.muted{color:#a6a0b3}.panel{border:1px solid rgba(255,255,255,.09);background:rgba(19,17,29,.9);border-radius:20px}
